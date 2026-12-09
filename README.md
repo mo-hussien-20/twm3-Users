@@ -7,7 +7,7 @@ else from the site list follows below.
 
 ![Twm3 - Users screenshot](docs/screenshot.png)
 
-📺 **Video walkthrough:** [شاهد شرح الأداة على يوتيوب]((https://youtu.be/-QZqh-0kHVI))
+📺 **Video walkthrough:** [شاهد شرح الأداة على يوتيوب](https://youtu.be/-QZqh-0kHVI)
 
 ## Features
 
